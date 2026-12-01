@@ -1,82 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book Haven - Online Book Store</title>
+
+    <title>Book Haven | Online Book Store</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header>
-    <h1>📚 Book Haven</h1>
-    <p>Your Favourite Place for Books</p>
+    <div class="logo">📚 Book Haven</div>
 
     <nav>
         <a href="#home">Home</a>
-        <a href="#books">Books</a>
         <a href="#categories">Categories</a>
+        <a href="#books">Books</a>
         <a href="#contact">Contact</a>
     </nav>
+
+    <div class="cart-icon">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
 </header>
 
-<section id="home" class="hero">
-    <h2>Discover Your Next Favourite Book!</h2>
-    <p>Explore thousands of stories and knowledge.</p>
-    <a href="#books" class="btn">Explore Books</a>
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Find Your Next Favourite Book!</h1>
+
+        <p>
+            Explore amazing stories, discover new ideas
+            and make reading a habit.
+        </p>
+
+        <a href="#books" class="shop-btn">
+            Explore Books
+        </a>
+    </div>
+
 </section>
+
+
+<!-- CATEGORIES -->
 
 <section id="categories">
-    <h2>Book Categories</h2>
-    <p>Fiction | Technology | Business | Self Development</p>
+
+    <h2>Explore Categories</h2>
+
+    <div class="category-container">
+
+        <div class="category">📖 Fiction</div>
+
+        <div class="category">💻 Technology</div>
+
+        <div class="category">💰 Business</div>
+
+        <div class="category">🌱 Self Development</div>
+
+    </div>
+
 </section>
 
+
+<!-- BOOKS SECTION -->
+
 <section id="books">
-    <h2>Available Books</h2>
 
-    <input type="text" id="search" placeholder="Search books...">
+    <h2>Popular Books</h2>
 
-    <div id="book-list">
+    <input
+        type="text"
+        id="search"
+        placeholder="Search your favourite book..."
+    >
+
+    <div class="book-container">
 
         <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+                 alt="Atomic Habits cover">
+
             <h3>Atomic Habits</h3>
-            <p>Author: James Clear</p>
-            <p>Price: ₹350</p>
-            <button onclick="addToCart('Atomic Habits',350)">Add to Cart</button>
+            <p>James Clear</p>
+            <h4>₹350</h4>
+
+            <button onclick="addToCart('Atomic Habits',350)">
+                Add to Cart
+            </button>
         </div>
 
+
         <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg"
+                 alt="Ikigai cover">
+
             <h3>Ikigai</h3>
-            <p>Author: Hector Garcia</p>
-            <p>Price: ₹250</p>
-            <button onclick="addToCart('Ikigai',250)">Add to Cart</button>
+            <p>Hector Garcia</p>
+            <h4>₹250</h4>
+
+            <button onclick="addToCart('Ikigai',250)">
+                Add to Cart
+            </button>
         </div>
 
+
         <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg"
+                 alt="Deep Work cover">
+
             <h3>Deep Work</h3>
-            <p>Author: Cal Newport</p>
-            <p>Price: ₹400</p>
-            <button onclick="addToCart('Deep Work',400)">Add to Cart</button>
+            <p>Cal Newport</p>
+            <h4>₹400</h4>
+
+            <button onclick="addToCart('Deep Work',400)">
+                Add to Cart
+            </button>
+        </div>
+
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg"
+                 alt="Rich Dad Poor Dad cover">
+
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Robert Kiyosaki</p>
+            <h4>₹300</h4>
+
+            <button onclick="addToCart('Rich Dad Poor Dad',300)">
+                Add to Cart
+            </button>
         </div>
 
     </div>
+
 </section>
+
+
+<!-- SHOPPING CART -->
 
 <section id="cart">
-    <h2>🛒 Shopping Cart</h2>
+
+    <h2>🛒 Your Shopping Cart</h2>
+
     <ul id="cart-items"></ul>
-    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <h3>Total Amount: ₹<span id="total">0</span></h3>
+
 </section>
+
+
+<!-- CONTACT -->
 
 <section id="contact">
+
     <h2>Contact Us</h2>
+
     <p>Email: bookhaven@example.com</p>
+
 </section>
 
+
 <footer>
+
     <p>© 2026 Book Haven. All Rights Reserved.</p>
+
 </footer>
+
 
 <script src="script.js"></script>
 

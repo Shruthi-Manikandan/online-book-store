@@ -1,4 +1,5 @@
 let total = 0;
+let count = 0;
 
 function addToCart(book, price) {
 
@@ -10,15 +11,19 @@ function addToCart(book, price) {
 
     cart.appendChild(item);
 
-    total = total + price;
+    total += price;
+
+    count++;
 
     document.getElementById("total").textContent = total;
 
-    alert(book + " added to cart!");
+    document.getElementById("cart-count").textContent = count;
+
+    alert(book + " added to your cart!");
 }
 
 
-// Search functionality
+// BOOK SEARCH FUNCTION
 
 document.getElementById("search").addEventListener("input", function() {
 
@@ -28,12 +33,16 @@ document.getElementById("search").addEventListener("input", function() {
 
     books.forEach(function(book) {
 
-        let name = book.querySelector("h3").textContent.toLowerCase();
+        let bookName = book.querySelector("h3").textContent.toLowerCase();
 
-        if (name.includes(searchValue)) {
-            book.style.display = "inline-block";
+        if (bookName.includes(searchValue)) {
+
+            book.style.display = "block";
+
         } else {
+
             book.style.display = "none";
+
         }
 
     });
